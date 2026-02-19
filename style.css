@@ -1,0 +1,30 @@
+body {
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    background-color: #f0f2f5; /* Adds a light background color */
+}
+header {
+    background-color: #f8f9fa; /* Light grey background */
+    border-bottom: 2px solid #000000; /* Black bottom border */
+    padding: 20px 0; /* Padding above and below the text */
+    text-align: center; /* Center-align the text */
+}
+header h1 {
+    font-size: 2em; /* Larger font size */
+    font-weight: bold; /* Bold font weight */
+    margin: 0; /* Remove default margin */
+    color: #000000; /* Black text color */
+}
+h3 {
+    font-size: 1.1em; /* Larger font size */
+    font-weight: normal; /* Bold font weight */
+    margin: 0; /* Remove default margin */
+    color: #000000; /* Black text color */
+}
+.content {
+    max-width: 700px;
+    margin: auto
+}
+.bio {
+    font-size: 25px;
+}
